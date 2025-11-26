@@ -7,7 +7,7 @@
         android:id="@+id/tv_login"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Login"
+        android:text="@string/login"
         android:textStyle="bold"
         android:textSize="24sp"
         android:gravity="center"
@@ -18,25 +18,30 @@
         android:layout_below="@id/tv_login"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan Username"
+        android:inputType="textPersonName|textAutoComplete"
+        android:autofillHints="@string/masukkan_username"
+        android:hint="@string/masukkan_username"
         android:layout_marginStart="16dp"
-        android:layout_marginEnd="16dp"/>
+        android:layout_marginEnd="16dp"
+        android:padding="12dp"/>
 
     <EditText
         android:id="@+id/edt_password"
         android:layout_below="@id/edt_username"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan Password"
+        android:hint="@string/masukkan_password"
+        android:inputType="textPassword"
+        android:autofillHints="@string/masukkan_password"
         android:layout_marginStart="16dp"
         android:layout_marginEnd="16dp"
-        />
+        android:padding="12dp" />
     <Button
         android:id="@+id/btn_login"
         android:layout_below="@id/edt_password"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Login"
+        android:text="@string/login"
         android:layout_marginStart="16dp"
         android:layout_marginEnd="16dp"/>
 
